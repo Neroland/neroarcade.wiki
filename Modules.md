@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules/>
+
 # Modules
 
 A NeroArcade game is ten **slots**, always in the same order. Each slot holds one **module chip** that decides one

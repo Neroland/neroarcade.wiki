@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/privacy/>
+
 # Privacy
 
 NeroArcade keeps as little about you as it can. This page says, in plain words, what a server keeps, how to choose

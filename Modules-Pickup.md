@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-pickup/>
+
 # Modules: Pickup
 
 The **Pickup** slot decides what the pawns collect. Up to **three** chips (the same chip twice with different

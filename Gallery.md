@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/gallery/>
+
 # Gallery
 
 The gallery is a showcase hall that shows everything NeroArcade adds, running on its own. It is meant for a test

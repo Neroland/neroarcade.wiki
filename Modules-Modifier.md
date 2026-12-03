@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-modifier/>
+
 # Modules: Modifier
 
 The **Modifier** slot adds one twist to the whole game. One chip. Empty means no modifier. Ingredient:

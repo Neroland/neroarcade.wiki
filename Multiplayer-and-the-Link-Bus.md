@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/multiplayer-and-the-link-bus/>
+
 # Multiplayer and the Link Bus
 
 A cabinet on its own seats one player. To play together, join cabinets into a **bus**: up to four cabinets play

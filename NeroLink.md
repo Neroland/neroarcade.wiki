@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/nerolink/>
+
 # NeroLink
 
 With the **NeroLink** mod on the server and the NeroLink companion app on your phone, NeroArcade shows up in the app

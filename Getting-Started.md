@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/getting-started/>
+
 # Getting Started
 
 From nothing to your own game on a cabinet in five steps. You need Neroland Core installed (it provides Nero Alloy,

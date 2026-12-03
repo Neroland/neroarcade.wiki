@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-theme/>
+
 # Modules: Theme
 
 The **Theme** slot decides the look and sound of the screen: its colours, sprites and start and end jingles. One

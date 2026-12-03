@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-rule/>
+
 # Modules: Rule
 
 The **Rule** slot decides how a match is won or lost. One chip. Empty means **Survive** (60 seconds, one life).

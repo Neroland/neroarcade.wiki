@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-pawn/>
+
 # Modules: Pawn
 
 The **Pawn** slot decides what each player steers and how it moves. One chip; every player in a game gets the same

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/building-a-game/>
+
 # Building a Game
 
 Three complete games, built chip by chip. They are three of the sixteen example games: in a creative world the

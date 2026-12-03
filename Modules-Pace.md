@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-pace/>
+
 # Modules: Pace
 
 The **Pace** slot decides how fast the game runs and whether that changes during a match. One chip. Empty means

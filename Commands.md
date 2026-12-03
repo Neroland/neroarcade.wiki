@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/commands/>
+
 # Commands
 
 NeroArcade's commands start with `/neroarcade`. The player commands need no operator permission; `gallery` and

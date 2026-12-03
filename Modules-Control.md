@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-control/>
+
 # Modules: Control
 
 The **Control** slot decides how the arcade buttons turn into movement and actions. One chip. Empty means

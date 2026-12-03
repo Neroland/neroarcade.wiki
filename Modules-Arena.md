@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/modules-arena/>
+
 # Modules: Arena
 
 The **Arena** slot decides the board: its size, its walls, and whether it scrolls or wraps. One chip. Empty means

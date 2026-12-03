@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroarcade/cartridges-and-sharing/>
+
 # Cartridges and Sharing
 
 A **Cartridge** holds one game: its title, its chips and their settings, an id, a revision number, and a list of the
